@@ -4,6 +4,7 @@ for i in range(1, rows + 1):
     # Print spaces first
     print(" " * (rows - i), end="")
     # Then print stars
-    print("*" * 2i)
+    print("*" * 2*i)
 
     print()
+
